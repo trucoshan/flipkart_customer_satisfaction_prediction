@@ -1,0 +1,2 @@
+# flipkart_customer_satisfaction_prediction
+This repository contains the flipkart customer_satisfaction_prediction project from AlmaBetter
